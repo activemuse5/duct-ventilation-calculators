@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en"><head>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZJWC6DHDZ5');</script>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="author" content="Janmesh Kumar"><meta name="color-scheme" content="light" />
+<link rel="icon" href="/favicon.png" />
+<title>Duct &amp; Ventilation Calculators — CFM, Exhaust Fan, Range Hood, HRV (Free)</title>
+<meta name="description" content="Free duct and ventilation calculators: ASHRAE 62.2 whole-house ventilation rate, bathroom exhaust fan size, kitchen range hood CFM, duct size and velocity, HRV/ERV heat recovery." />
+<link rel="canonical" href="https://activemuse5.github.io/duct-ventilation-calculators/" />
+<meta property="og:type" content="website" /><meta property="og:title" content="Duct &amp; Ventilation Calculators — CFM, Exhaust Fan, Range Hood, HRV (Free)" />
+<meta property="og:description" content="Size fresh air, exhaust fans, range hoods and ducts from the published rules — ASHRAE 62.2, HVI and Manual D — free, no sign-up." />
+<meta property="og:url" content="https://activemuse5.github.io/duct-ventilation-calculators/" /><meta name="twitter:card" content="summary" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Duct & Ventilation Calculators",
+   "url": "https://activemuse5.github.io/duct-ventilation-calculators/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Free duct and ventilation calculators: ASHRAE 62.2 whole-house ventilation rate, bathroom exhaust fan size, kitchen range hood CFM, duct size from CFM and velocity, duct velocity checker, HRV/ERV heat recovery."
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much fresh air does a house need (ASHRAE 62.2)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ASHRAE Standard 62.2 sets the whole-house ventilation rate at 0.03 CFM per square foot of floor area plus 7.5 CFM for each bedroom plus one. A 2,000 sq ft, three-bedroom home needs 0.03 x 2,000 + 7.5 x 4 = 60 + 30 = 90 CFM of continuous fresh air, about 0.34 air changes per hour with 8 ft ceilings. Local code editions differ, and where the code official requires a different rate, that rate wins. Tool 1 runs the formula."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What size bathroom exhaust fan do I need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Home Ventilating Institute rule: up to 100 sq ft, 1 CFM per square foot with a 50 CFM minimum, so an 8 x 10 ft bathroom needs 80 CFM. Above 100 sq ft, add fixtures instead: 50 CFM each for toilet, shower and tub, 100 CFM for a jetted tub - a large bath with toilet, shower and jetted tub needs about 200 CFM. The code floor is 50 CFM intermittent or 20 CFM continuous, and long or bent ducts cut what a fan really delivers, so buy above the target. Tool 2 checks both methods plus an 8 air-changes-per-hour cross-check."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many CFM does a range hood need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Run every rule that applies and take the largest. Gas cooktop: 100 CFM per 10,000 BTU/h of total burner output, so a 60,000 BTU/h range points to 600 CFM and a 44,500 BTU/h range to about 445 CFM. Width: about 100 CFM per linear foot at a wall, 150 over an island. Room check: 15 air changes per hour, which for a 14 x 16 ft kitchen with 9 ft ceilings is 504 CFM. Above 400 CFM most US codes (IRC M1503.6) require a makeup-air system, which surprises many buyers. Tool 3 compares the three rules."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What size duct do I need for 1,200 CFM?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the air speed you design for. Area = CFM / velocity, so at the ACCA Manual D recommended 700 FPM for a rigid supply trunk, 1,200 CFM needs 1.71 sq ft (246.9 sq in), a round duct 17.73 inches across - the next standard size is 18 inches, where the air actually moves at about 679 FPM. That is a velocity check only: a real Manual D design also works through friction rate, fitting losses and the blower's available static pressure. Tool 4 sizes by velocity."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my duct velocity too high?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Divide CFM by the duct area in square feet. A 10-inch round duct has 78.5 sq in (0.55 sq ft) of area, so 400 CFM moves through it at about 733 FPM - fine for a supply trunk (Manual D: 700 recommended, 900 maximum for rigid), fast for a branch (600 recommended) and too fast for a return branch (400 recommended). A 6-inch branch carrying 150 CFM runs at about 764 FPM, which is why small branches whistle. Tool 5 checks any round duct."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much heat does an HRV or ERV recover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ventilation air carries heat at 1.08 x CFM x temperature difference BTU per hour. At 90 CFM with 70 F indoors and 0 F outdoors that is 6,804 BTU/h leaving with the exhaust; a unit with 70% sensible recovery efficiency returns about 4,763 BTU/h and only 2,041 BTU/h is still lost. Typical certified residential units recover roughly 55-85% depending on model and temperature, and the US Department of Energy puts the recoverable share at up to about 80%. Tool 6 prices the recovery over a season too."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is an air change per hour (ACH)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ACH is how many times a room's whole volume of air is replaced in an hour: ACH = CFM x 60 / room volume in cubic feet. An 8 x 10 ft bathroom with an 8 ft ceiling holds 640 cu ft, so an 80 CFM fan gives 80 x 60 / 640 = 7.5 ACH, close to the 8 ACH the bathroom sizing rule is built on. Whole houses run far lower - the 90 CFM ASHRAE 62.2 rate for a 2,000 sq ft home is only about 0.34 ACH."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are these ventilation figures exact, and is this duct design?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. They are planning estimates from published rules - ASHRAE 62.2, HVI sizing guidance, ACCA Manual D velocity targets and the standard-air sensible-heat formula - using defaults you should replace with your own measurements. They do not design a duct system: friction rate, fitting equivalent lengths, blower static pressure, makeup air, combustion safety and local code all sit with a licensed HVAC contractor, whose assessment overrides any estimate here."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --accent:#0f766e; --accent-dark:#115e59;
+    --tint:#f0fdfa; --tint-line:#99f6e4; --stat:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:auto}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55;font-size:16px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--accent)}
+  .skip-link{position:absolute;left:8px;top:-64px;z-index:100;background:var(--accent-dark);color:#fff;font-weight:700;padding:10px 16px;border-radius:0 0 10px 10px;text-decoration:none}
+  .skip-link:focus{top:0;outline:3px solid var(--ink);outline-offset:2px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .brand{font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+  .brand svg{flex:none}
+  nav a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;padding:8px 10px;border-radius:8px}
+  nav a.nl:hover{color:var(--accent);background:var(--tint)}
+  header.hero{padding:34px 0 8px}
+  header.hero h1{font-size:2rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+  header.hero p{color:var(--muted);max-width:72ch;margin:0 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600;color:var(--muted)}
+  .chip b{color:var(--accent-dark)}
+  .start{margin:14px 0 0;font-size:1rem}
+  .start a{font-weight:700}
+  section{padding:26px 0 6px;scroll-margin-top:84px}
+  #top{scroll-margin-top:84px}
+  h2.sec{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+  p.secsub{color:var(--muted);margin:0 0 18px;max-width:75ch}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .tool{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.04);scroll-margin-top:84px}
+  .tool.wide{grid-column:1 / -1}
+  .tool-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+  .icon{flex:none;width:44px;height:44px;border-radius:10px;background:var(--tint);border:1px solid var(--tint-line);display:flex;align-items:center;justify-content:center}
+  .tool-head h3{margin:0;font-size:1.12rem;line-height:1.25}
+  .tool-head p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  .fields.three{grid-template-columns:1fr 1fr 1fr}
+  .field label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:1rem;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .field.full{grid-column:1 / -1}
+  .loads{margin-bottom:14px}
+  .loadrow{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:end;margin-bottom:8px}
+  .loadrow .field{min-width:0}
+  .loadrow .field input{min-width:0;padding:9px 6px}
+  .loadrow .field label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .loadrow .lname{font-weight:700;font-size:.95rem;padding-bottom:10px}
+  .loadhead{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;font-size:.78rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .result{margin-top:16px;background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:16px}
+  .result .big-label{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+  .result .big{font-size:2.1rem;font-weight:800;line-height:1.1;color:var(--accent-dark);margin:2px 0 12px}
+  .result .big small{font-size:1rem;font-weight:700;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stats.four{grid-template-columns:repeat(4,1fr)}
+  .stat{background:var(--stat);border:1px solid var(--tint-line);border-radius:9px;padding:8px 10px}
+  .stat .v{font-size:1.08rem;font-weight:800}
+  .stat .k{font-size:.76rem;color:var(--muted);font-weight:600}
+  .formula{margin:12px 0 0;font-size:.85rem;color:var(--muted)}
+  .formula code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.82rem;color:var(--ink)}
+  .guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:16px}
+  .guide h3{margin:0 0 8px;font-size:1.2rem}
+  .guide p{color:var(--muted);margin:0 0 10px}
+  .guide p:last-child{margin-bottom:0}
+  .worked{background:var(--tint);border:1px solid var(--tint-line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:.95rem}
+  .worked b{color:var(--accent-dark)}
+  .warn{background:#fef2f2;border:1px solid #fecaca;border-radius:10px;padding:12px 14px;color:#7f1d1d;font-size:.95rem}
+  .cta{margin-top:12px}
+  .cta a{font-weight:700}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;flex:none}
+  details[open ] summary::after{content:"–"}
+  details .ans{padding:0 16px 16px;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600;font-size:.93rem;min-height:2.25rem;display:inline-flex;align-items:center}
+  .links a:hover{border-color:var(--accent);background:var(--tint)}
+  .trust{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .trust .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .trust h3{margin:0 0 8px;font-size:1.05rem}
+  .trust p{margin:0 0 10px;color:var(--muted);font-size:.93rem}
+  .trust p:last-child{margin-bottom:0}
+  table.ref{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.93rem}
+  .ref-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.ref th,table.ref td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+  table.ref th{background:var(--tint);color:var(--accent-dark)}
+  table.ref tr:last-child td{border-bottom:0}
+  footer{margin-top:34px;border-top:1px solid var(--line);background:#fff;padding:22px 0 30px}
+  footer p{margin:0 0 6px;color:var(--muted);font-size:.9rem}
+  footer p strong{color:var(--ink)}
+  @media (max-width:760px){
+    .grid,.trust{grid-template-columns:1fr}
+    .tool.wide{grid-column:auto}
+    .stats.four{grid-template-columns:1fr 1fr}
+    .fields.three{grid-template-columns:1fr}
+    .tool{padding:16px}
+    table.ref{font-size:.8rem}
+    table.ref th,table.ref td{padding:7px 6px}
+    header.hero h1{font-size:1.6rem}
+    .result .big{font-size:1.8rem}
+    nav a.nl{padding:8px 6px;font-size:.86rem}
+  }
+  @media (forced-colors: active){
+    /* Tint/shadow emphasis is forced away in this mode; replace it with edge weight. */
+    .tool,.guide,details,.trust .box,.chip,.stat,.links a,.icon{border-color:CanvasText}
+    .result,.worked{border:2px solid CanvasText}
+    .warn{border:3px double CanvasText}
+    .field input,.field select{border-color:ButtonBorder}
+    .field input:focus,.field select:focus,.skip-link:focus{outline-color:Highlight}
+    .skip-link{border:2px solid CanvasText}
+    table.ref th{border-bottom:2px solid CanvasText}
+    .am-logo{forced-color-adjust:none}
+  }
+  @media print{
+    nav,.chips,.start,.links{display:none}
+    body{background:#fff;color:#000}
+    .tool,.guide,details,.trust .box{break-inside:avoid;box-shadow:none}
+    .result,.worked{background:#fff}
+    a{color:#000;text-decoration:none}
+  }
+</style><script>var _ld=0;function _load3p(){if(_ld)return;_ld=1;setTimeout(function(){var a=document.createElement('script');a.async=true;a.src='https://www.googletagmanager.com/gtag/js?id=G-ZJWC6DHDZ5';document.head.appendChild(a);var b=document.createElement('script');b.async=true;b.crossOrigin='anonymous';b.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4967536462781212';document.head.appendChild(b);},300);}addEventListener('scroll',_load3p,{passive:true,once:true});addEventListener('touchstart',_load3p,{passive:true,once:true});addEventListener('click',_load3p,{once:true});setTimeout(_load3p,6000);</script></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav aria-label="Main"><div class="wrap"><a class="brand" href="#main"><svg class="am-logo" width="30" height="30" viewBox="0 0 48 48" role="img" aria-label="Active Muse logo" style="flex:none;vertical-align:middle;border-radius:7px"><rect width="48" height="48" rx="11" fill="#2563eb"/><rect x="11" y="7" width="26" height="34" rx="5" fill="#ffffff"/><rect x="15" y="11" width="18" height="7" rx="2" fill="#2563eb"/><circle cx="18" cy="24" r="2.4" fill="#1e293b"/><circle cx="24" cy="24" r="2.4" fill="#1e293b"/><circle cx="30" cy="24" r="2.4" fill="#1e293b"/><circle cx="18" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="24" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="30" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="18" cy="37" r="2.4" fill="#1e293b"/><circle cx="24" cy="37" r="2.4" fill="#1e293b"/><circle cx="30" cy="37" r="2.4" fill="#2563eb"/></svg> Duct &amp; Ventilation Calculators</a>
+<a class="nl" href="#tools">Calculators</a><a class="nl" href="#guides">Guides</a><a class="nl" href="#faq">FAQ</a><a class="nl" href="#about">About</a></div></nav>
+<main id="main" class="wrap">
+<header class="hero" id="top"><h1>Duct &amp; Ventilation Calculators</h1>
+<p>Air is the half of heating and cooling nobody sees: how much fresh air a tight house needs, whether a bathroom fan can clear steam before it condenses, why a range hood over 400 CFM suddenly needs makeup air, and how fast air is really moving inside a duct. These six free calculators run the published rules behind those questions - ASHRAE 62.2 for whole-house ventilation, HVI sizing for bathroom and kitchen exhaust, ACCA Manual D velocity targets for ducts, and the sensible-heat formula for HRV/ERV recovery. Formulas are shown, defaults are replaceable, and your inputs never leave the browser.</p>
+<div class="chips"><span class="chip"><b>6</b> free calculators</span><span class="chip">ASHRAE 62.2 + HVI + Manual D</span><span class="chip">No sign-up</span><span class="chip">Runs in your browser</span></div>
+<p class="start">Start here: <a href="#t1">how much fresh air does my house need?</a> — then check <a href="#t2">bathroom fan size</a>.</p></header>
+<section id="tools"><h2 class="sec">The calculators</h2>
+<p class="secsub">Defaults are a worked example, not a recommendation. Swap in your floor area, room measurements, burner ratings and duct sizes.</p>
+<div class="grid"><article class="tool" id="t1"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></div><div><h3>1. Whole-House Ventilation Rate (ASHRAE 62.2)</h3><p>Continuous fresh air your home needs, by floor area and bedrooms.</p></div></div>
+<div class="fields"><div class="field"><label for="t1-area">Floor area (sq ft)</label><input id="t1-area" type="number" step="any" value="2000"></div><div class="field"><label for="t1-bed">Bedrooms</label><input id="t1-bed" type="number" step="any" value="3"></div><div class="field"><label for="t1-ceil">Ceiling height (ft)</label><input id="t1-ceil" type="number" step="any" value="8"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">ASHRAE 62.2 ventilation rate</div><div class="big" id="t1-big">90 <small>CFM continuous fresh air</small></div><div class="stats"><div class="stat"><div class="v" id="t1-s1">60 + 30 CFM</div><div class="k">area term + occupant term</div></div><div class="stat"><div class="v" id="t1-s2">0.34 ACH</div><div class="k">air changes per hour</div></div></div></div>
+<p class="formula">Formula: <code>CFM = 0.03 x floor area + 7.5 x (bedrooms + 1)</code> (ASHRAE 62.2; count at least one bedroom). ACH = CFM x 60 / (area x ceiling). Local code editions differ - the rate your code official requires is the one that counts.</p></article><article class="tool" id="t2"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 9c0-3 1-6 4-6 1 3-1 6-4 6zM15 12c3 0 6 1 6 4-3 1-6-1-6-4zM12 15c0 3-1 6-4 6-1-3 1-6 4-6zM9 12c-3 0-6-1-6-4 3-1 6 1 6 4z"/></svg></div><div><h3>2. Bathroom Exhaust Fan Size</h3><p>HVI area and fixture methods, with an 8 ACH cross-check.</p></div></div>
+<div class="fields"><div class="field"><label for="t2-l">Length (ft)</label><input id="t2-l" type="number" step="any" value="8"></div><div class="field"><label for="t2-w">Width (ft)</label><input id="t2-w" type="number" step="any" value="10"></div><div class="field"><label for="t2-h">Ceiling height (ft)</label><input id="t2-h" type="number" step="any" value="8"></div><div class="field"><label for="t2-fix">Fixtures over 100 sq ft: toilet/shower/tub count</label><input id="t2-fix" type="number" step="any" value="3"></div><div class="field"><label for="t2-jet">Jetted tubs</label><input id="t2-jet" type="number" step="any" value="0"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Bathroom fan size needed</div><div class="big" id="t2-big">80 <small>CFM fan (HVI area method)</small></div><div class="stats"><div class="stat"><div class="v" id="t2-s1">85 CFM</div><div class="k">8 air changes per hour check</div></div><div class="stat"><div class="v" id="t2-s2">50 / 20 CFM</div><div class="k">code floor: intermittent / continuous</div></div></div></div>
+<p class="formula">HVI: up to 100 sq ft, <code>1 CFM per sq ft, minimum 50 CFM</code>; over 100 sq ft, 50 CFM per toilet, shower and tub plus 100 per jetted tub. The 8 ACH check is <code>8 x volume / 60</code> = 85 CFM here - size to the larger figure, and buy above it if the duct run is long.</p></article><article class="tool" id="t3"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M6 21v-4h12v4M8 17l2-7h4l2 7M12 10V4M9 4h6"/></svg></div><div><h3>3. Kitchen Range Hood CFM</h3><p>Burner, width and room rules compared - take the largest.</p></div></div>
+<div class="fields"><div class="field"><label for="t3-btu">Total burner output, gas (BTU/h)</label><input id="t3-btu" type="number" step="any" value="60000"></div><div class="field"><label for="t3-width">Hood width (ft)</label><input id="t3-width" type="number" step="any" value="3"></div><div class="field"><label for="t3-l">Kitchen length (ft)</label><input id="t3-l" type="number" step="any" value="14"></div><div class="field"><label for="t3-w">Kitchen width (ft)</label><input id="t3-w" type="number" step="any" value="16"></div><div class="field"><label for="t3-h">Ceiling height (ft)</label><input id="t3-h" type="number" step="any" value="9"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Range hood airflow needed</div><div class="big" id="t3-big">600 <small>CFM hood (burner rule wins)</small></div><div class="stats"><div class="stat"><div class="v" id="t3-s1">300 CFM</div><div class="k">width rule (100 CFM/ft, wall)</div></div><div class="stat"><div class="v" id="t3-s2">504 CFM - makeup air over 400 CFM</div><div class="k">room rule (15 ACH)</div></div></div></div>
+<p class="formula">Gas rule: <code>CFM = total burner BTU/h / 100</code>. Width rule: 100 CFM per foot at a wall, 150 over an island. Room rule: <code>15 x volume / 60</code>. Hoods rated above 400 CFM need makeup air under IRC M1503.6 in most US jurisdictions.</p></article><article class="tool" id="t4"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div><div><h3>4. Duct Size from CFM &amp; Velocity</h3><p>Cross-section and round diameter for the air speed you design to.</p></div></div>
+<div class="fields"><div class="field"><label for="t4-cfm">Airflow (CFM)</label><input id="t4-cfm" type="number" step="any" value="1200"></div><div class="field"><label for="t4-vel">Design velocity (FPM)</label><input id="t4-vel" type="number" step="any" value="700"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Round duct diameter needed</div><div class="big" id="t4-big">17.73 <small>inch round duct (use 18 in)</small></div><div class="stats"><div class="stat"><div class="v" id="t4-s1">1.71 sq ft (246.9 sq in)</div><div class="k">duct cross-section area</div></div><div class="stat"><div class="v" id="t4-s2">679 FPM</div><div class="k">actual velocity in the 18 in duct</div></div></div></div>
+<p class="formula">Formula: <code>area (sq ft) = CFM / FPM</code>; round diameter = sqrt(4 x area in sq in / pi), stepped up to the next even-inch size. Manual D recommended velocities (rigid): supply trunk 700, supply branch 600, return trunk 600, return branch 400 FPM. Velocity sizing only - friction and static pressure still need a Manual D design.</p></article><article class="tool" id="t5"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h13a3 3 0 1 0-3-3M3 12h17a3 3 0 1 1-3 3M3 16h9"/></svg></div><div><h3>5. Duct Velocity Checker</h3><p>How fast air is really moving in a round duct you can measure.</p></div></div>
+<div class="fields"><div class="field"><label for="t5-cfm">Airflow (CFM)</label><input id="t5-cfm" type="number" step="any" value="400"></div><div class="field"><label for="t5-dia">Round duct diameter (in)</label><input id="t5-dia" type="number" step="any" value="10"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Duct velocity</div><div class="big" id="t5-big">733 <small>FPM air velocity</small></div><div class="stats"><div class="stat"><div class="v" id="t5-s1">78.5 sq in (0.55 sq ft)</div><div class="k">duct cross-section area</div></div><div class="stat"><div class="v" id="t5-s2">OK trunk, fast branch</div><div class="k">vs Manual D targets</div></div></div></div>
+<p class="formula">Formula: <code>velocity = CFM x 144 / area (sq in)</code>, area = pi x diameter squared / 4. Manual D maximums (rigid): supply trunk 900, supply branch 900, return trunk 700, return branch 700 FPM - recommended figures are lower, and noise climbs with velocity.</p></article><article class="tool" id="t6"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h13M13 3l4 4-4 4M20 17H7M11 13l-4 4 4 4"/></svg></div><div><h3>6. HRV / ERV Heat Recovery</h3><p>Heat a recovery ventilator hands back instead of exhausting.</p></div></div>
+<div class="fields"><div class="field"><label for="t6-cfm">Ventilation rate (CFM)</label><input id="t6-cfm" type="number" step="any" value="90"></div><div class="field"><label for="t6-dt">Indoor minus outdoor (F, design day)</label><input id="t6-dt" type="number" step="any" value="70"></div><div class="field"><label for="t6-sre">Sensible recovery efficiency (%)</label><input id="t6-sre" type="number" step="any" value="70"></div><div class="field"><label for="t6-avgdt">Average winter difference (F)</label><input id="t6-avgdt" type="number" step="any" value="35"></div><div class="field"><label for="t6-days">Heating season (days)</label><input id="t6-days" type="number" step="any" value="180"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Heat recovered</div><div class="big" id="t6-big">4,763 <small>BTU/h recovered on the design day</small></div><div class="stats"><div class="stat"><div class="v" id="t6-s1">2,041 BTU/h</div><div class="k">still lost with exhaust air</div></div><div class="stat"><div class="v" id="t6-s2">10.29 MMBTU</div><div class="k">recovered over the season</div></div></div></div>
+<p class="formula">Formula: <code>heat in exhaust air = 1.08 x CFM x temperature difference</code> BTU/h (standard air); recovered = that x SRE. Seasonal recovery uses the average difference over the season. Certified residential SRE runs roughly 55-85% by model and temperature - use the rating for the exact unit.</p></article></div></section>
+<section id="guides"><h2 class="sec">Guides</h2><p class="secsub">Three short guides with the arithmetic worked through, so every calculator can be checked by hand.</p>
+<article class="guide"><h3>Guide 1 — Fresh air by formula: ASHRAE 62.2</h3>
+<p>A tight house no longer leaks enough air to dilute indoor pollutants by accident, so ventilation becomes a deliberate rate. ASHRAE Standard 62.2 builds it from two terms: 0.03 CFM per square foot of floor area for the building's own emissions (materials, furnishings), plus 7.5 CFM per expected occupant, counted as bedrooms plus one, for the people. Neither term substitutes for the other.</p>
+<p class="worked"><b>Worked example:</b> 2,000 sq ft, three bedrooms: 0.03 x 2,000 = 60 CFM plus 7.5 x (3 + 1) = 30 CFM, total <b>90 CFM</b> continuous - about <b>0.34 air changes per hour</b> with 8 ft ceilings. A 1,525 sq ft two-bedroom home needs 0.03 x 1,525 + 7.5 x 3 = <b>68.25 CFM</b>. Code editions and local amendments differ, and the rate your code official requires is the one that counts.</p>
+<p>That rate is a continuous background flow, separate from the big intermittent exhausts in the bathroom and kitchen - which is why a house can need 90 CFM all day and a 600 CFM hood for twenty minutes.</p></article>
+<article class="guide"><h3>Guide 2 — Exhaust sizing: bathroom steam and kitchen smoke</h3>
+<p>Bathroom fans are sized by the Home Ventilating Institute: 1 CFM per square foot up to 100 sq ft (50 CFM minimum), then by fixtures above that - 50 CFM per toilet, shower and tub, 100 for a jetted tub. The area rule is really an air-changes rule in disguise: at an 8 ft ceiling it gives about 7.5 air changes per hour, close to the 8 ACH basis HVI cites, so tall ceilings argue for the larger figure. Kitchens run three rules at once - burner output for gas, hood width, and 15 air changes of room volume - and take the largest.</p>
+<p class="worked"><b>Worked example:</b> an 8 x 10 ft bathroom needs <b>80 CFM</b> by area, <b>85 CFM</b> by the 8 ACH check (8 x 640 / 60). A 60,000 BTU/h gas range under a 3 ft wall hood in a 14 x 16 x 9 ft kitchen: burner rule <b>600 CFM</b>, width rule 300 CFM, room rule <b>504 CFM</b> - buy for 600, and note that anything over 400 CFM triggers makeup-air requirements under IRC M1503.6 in most US jurisdictions.</p>
+<p>Ratings are measured on a bench; ducts, elbows and caps all subtract. A fan that only just meets the target on the box will miss it in the ceiling.</p></article>
+<article class="guide"><h3>Guide 3 — Duct velocity, and the heat ventilation throws away</h3>
+<p>Air speed inside a duct is airflow divided by cross-section area, and ACCA Manual D keeps residential speeds in a quiet band: about 700 FPM recommended in a rigid supply trunk, 600 in branches and return trunks, 400 in return branches, with maximums above each. Size a duct by choosing the velocity first, then area = CFM / velocity. Separately, every cubic foot of warm air exhausted carries heat with it at 1.08 x CFM x temperature difference BTU per hour - the loss an HRV or ERV partly hands back.</p>
+<p class="worked"><b>Worked example:</b> 1,200 CFM at 700 FPM needs 1.71 sq ft (246.9 sq in), a <b>17.73-inch</b> round duct, so 18 inches standard, running at <b>679 FPM</b>. A 10-inch duct carrying 400 CFM runs at <b>733 FPM</b> - acceptable in a trunk, fast in a branch. And 90 CFM of ventilation at a 70 F difference carries out <b>6,804 BTU/h</b>; at 70% recovery efficiency an HRV returns <b>4,763 BTU/h</b> of it, about <b>10.29 MMBTU</b> over a 180-day season at a 35 F average difference.</p>
+<p>Velocity is only the first duct check. Friction rate, fitting losses and blower static pressure decide whether the designed airflow ever arrives - that full design is Manual D work for a contractor.</p></article>
+<div class="warn"><b>Safety and scope:</b> these are planning estimates from published rules, not a duct design or a code ruling. Friction-rate duct design, blower static pressure, makeup air, combustion-appliance backdrafting, permits and local code all sit with a licensed HVAC contractor. Exhaust fans must duct to the outdoors, never into an attic.</div>
+</section>
+<section id="faq"><h2 class="sec">Frequently asked questions</h2><p class="secsub">Short answers, arithmetic included.</p><details><summary>How much fresh air does a house need (ASHRAE 62.2)?</summary><div class="ans">ASHRAE Standard 62.2 sets the whole-house ventilation rate at 0.03 CFM per square foot of floor area plus 7.5 CFM for each bedroom plus one. A 2,000 sq ft, three-bedroom home needs 0.03 x 2,000 + 7.5 x 4 = 60 + 30 = 90 CFM of continuous fresh air, about 0.34 air changes per hour with 8 ft ceilings. Local code editions differ, and where the code official requires a different rate, that rate wins. Tool 1 runs the formula.</div></details><details><summary>What size bathroom exhaust fan do I need?</summary><div class="ans">The Home Ventilating Institute rule: up to 100 sq ft, 1 CFM per square foot with a 50 CFM minimum, so an 8 x 10 ft bathroom needs 80 CFM. Above 100 sq ft, add fixtures instead: 50 CFM each for toilet, shower and tub, 100 CFM for a jetted tub - a large bath with toilet, shower and jetted tub needs about 200 CFM. The code floor is 50 CFM intermittent or 20 CFM continuous, and long or bent ducts cut what a fan really delivers, so buy above the target. Tool 2 checks both methods plus an 8 air-changes-per-hour cross-check.</div></details><details><summary>How many CFM does a range hood need?</summary><div class="ans">Run every rule that applies and take the largest. Gas cooktop: 100 CFM per 10,000 BTU/h of total burner output, so a 60,000 BTU/h range points to 600 CFM and a 44,500 BTU/h range to about 445 CFM. Width: about 100 CFM per linear foot at a wall, 150 over an island. Room check: 15 air changes per hour, which for a 14 x 16 ft kitchen with 9 ft ceilings is 504 CFM. Above 400 CFM most US codes (IRC M1503.6) require a makeup-air system, which surprises many buyers. Tool 3 compares the three rules.</div></details><details><summary>What size duct do I need for 1,200 CFM?</summary><div class="ans">It depends on the air speed you design for. Area = CFM / velocity, so at the ACCA Manual D recommended 700 FPM for a rigid supply trunk, 1,200 CFM needs 1.71 sq ft (246.9 sq in), a round duct 17.73 inches across - the next standard size is 18 inches, where the air actually moves at about 679 FPM. That is a velocity check only: a real Manual D design also works through friction rate, fitting losses and the blower's available static pressure. Tool 4 sizes by velocity.</div></details><details><summary>Is my duct velocity too high?</summary><div class="ans">Divide CFM by the duct area in square feet. A 10-inch round duct has 78.5 sq in (0.55 sq ft) of area, so 400 CFM moves through it at about 733 FPM - fine for a supply trunk (Manual D: 700 recommended, 900 maximum for rigid), fast for a branch (600 recommended) and too fast for a return branch (400 recommended). A 6-inch branch carrying 150 CFM runs at about 764 FPM, which is why small branches whistle. Tool 5 checks any round duct.</div></details><details><summary>How much heat does an HRV or ERV recover?</summary><div class="ans">Ventilation air carries heat at 1.08 x CFM x temperature difference BTU per hour. At 90 CFM with 70 F indoors and 0 F outdoors that is 6,804 BTU/h leaving with the exhaust; a unit with 70% sensible recovery efficiency returns about 4,763 BTU/h and only 2,041 BTU/h is still lost. Typical certified residential units recover roughly 55-85% depending on model and temperature, and the US Department of Energy puts the recoverable share at up to about 80%. Tool 6 prices the recovery over a season too.</div></details><details><summary>What is an air change per hour (ACH)?</summary><div class="ans">ACH is how many times a room's whole volume of air is replaced in an hour: ACH = CFM x 60 / room volume in cubic feet. An 8 x 10 ft bathroom with an 8 ft ceiling holds 640 cu ft, so an 80 CFM fan gives 80 x 60 / 640 = 7.5 ACH, close to the 8 ACH the bathroom sizing rule is built on. Whole houses run far lower - the 90 CFM ASHRAE 62.2 rate for a 2,000 sq ft home is only about 0.34 ACH.</div></details><details><summary>Are these ventilation figures exact, and is this duct design?</summary><div class="ans">No. They are planning estimates from published rules - ASHRAE 62.2, HVI sizing guidance, ACCA Manual D velocity targets and the standard-air sensible-heat formula - using defaults you should replace with your own measurements. They do not design a duct system: friction rate, fitting equivalent lengths, blower static pressure, makeup air, combustion safety and local code all sit with a licensed HVAC contractor, whose assessment overrides any estimate here.</div></details></section>
+<section id="more"><h2 class="sec">More free calculators</h2><p class="secsub">Neighbouring collections from the same library.</p>
+<div class="links">
+<a href="https://activemuse5.github.io/hvac-ac-calculators/">HVAC &amp; AC</a>
+<a href="https://activemuse5.github.io/heat-pump-calculators/">Heat Pump</a>
+<a href="https://activemuse5.github.io/gas-heating-bill-calculators/">Gas &amp; Heating Bill</a>
+<a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy</a>
+<a href="https://activemuse5.github.io/insulation-heat-loss-calculators/">Insulation &amp; Heat Loss</a>
+<a href="https://activemuse5.github.io/plumbing-water-heater-calculators/">Plumbing &amp; Water Heater</a>
+<a href="https://activemuse5.github.io/">All calculators</a>
+</div></section>
+<section id="about"><h2 class="sec">About, privacy and terms</h2>
+<div class="trust">
+<div class="box"><h3>About</h3><p>Duct &amp; Ventilation Calculators is a free, single-page collection kept by Janmesh Kumar, an individual based in India. Every result shows its formula and the published rule behind it, so a number can be traced rather than trusted. Treat the outputs as planning estimates for comparing options — not as duct design, code compliance, or installation guidance.</p>
+<p>Questions or corrections: <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a></p></div>
+<div class="box"><h3>Privacy</h3><p>Nothing you type into a calculator is transmitted or stored; the maths happens on your device. Visit counting uses Google Analytics in aggregate, and its script loads lazily — after a scroll, tap or click, or a few seconds in. There are no accounts to create and no personal data is sold.</p></div>
+<div class="box"><h3>Terms</h3><p>Estimates here support planning only. A Manual D duct design, blower static-pressure limits, makeup-air and combustion-safety rules, building code, permit requirements and a licensed HVAC contractor all outrank a web calculator. Verify airflow, duct sizes and exhaust routes before purchase or installation; we accept no liability for decisions taken from an estimate.</p></div>
+<div class="box"><h3>Contact</h3><p>Questions, corrections or a formula you think is wrong: <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>. Please include the calculator name and the inputs you used so the number can be reproduced.</p></div>
+<div class="box"><h3>Affiliate disclosure</h3><p>At present this page contains no affiliate links and earns nothing from any product or brand mentioned. Should that ever change, the links will be disclosed here and beside the link itself, and no commercial arrangement will alter a formula, a default or a result.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p><strong>Duct &amp; Ventilation Calculators</strong> — free planning estimates, formulas on show.</p>
+<p>Maintained by Janmesh Kumar · <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> · <a href="https://activemuse5.github.io/">All calculator collections</a></p></div></footer>
+<script>
+function n(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?0:v;}
+function set(id,t){document.getElementById(id).textContent=t;}
+function fmt(x,d){return x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
+function calc(){
+ var bed=Math.max(1,n('t1-bed')),areaTerm=0.03*n('t1-area'),occTerm=7.5*(bed+1),cfm=areaTerm+occTerm;
+ var vol=n('t1-area')*n('t1-ceil');
+ document.getElementById('t1-big').innerHTML=fmt(cfm,0)+' <small>CFM continuous fresh air</small>';
+ set('t1-s1',fmt(areaTerm,0)+' + '+fmt(occTerm,0)+' CFM');set('t1-s2',vol>0?fmt(cfm*60/vol,2)+' ACH':'—');
+ var bArea=n('t2-l')*n('t2-w'),bVol=bArea*n('t2-h');
+ var hvi=bArea>100?50*n('t2-fix')+100*n('t2-jet'):Math.max(50,bArea);
+ document.getElementById('t2-big').innerHTML=fmt(hvi,0)+' <small>CFM fan (HVI '+(bArea>100?'fixture':'area')+' method)</small>';
+ set('t2-s1',fmt(8*bVol/60,0)+' CFM');set('t2-s2','50 / 20 CFM');
+ var gasRule=n('t3-btu')/100,widthRule=n('t3-width')*100,roomRule=15*n('t3-l')*n('t3-w')*n('t3-h')/60;
+ var hood=Math.max(gasRule,widthRule,roomRule);
+ var winner=hood===gasRule?'burner':(hood===roomRule?'room':'width');
+ document.getElementById('t3-big').innerHTML=fmt(hood,0)+' <small>CFM hood ('+winner+' rule wins)</small>';
+ set('t3-s1',fmt(widthRule,0)+' CFM');set('t3-s2',fmt(roomRule,0)+' CFM'+(hood>400?' - makeup air over 400 CFM':''));
+ var vel=Math.max(1,n('t4-vel')),sqft=n('t4-cfm')/vel,sqin=sqft*144;
+ var dia=Math.sqrt(4*sqin/Math.PI),std=Math.min(24,Math.max(4,Math.ceil((Math.round(dia*100)/100)/2)*2));
+ var stdVel=n('t4-cfm')/(Math.PI*std*std/4/144);
+ document.getElementById('t4-big').innerHTML=fmt(dia,2)+' <small>inch round duct (use '+std+' in)</small>';
+ set('t4-s1',fmt(sqft,2)+' sq ft ('+fmt(sqin,1)+' sq in)');set('t4-s2',fmt(stdVel,0)+' FPM');
+ var dArea=Math.PI*n('t5-dia')*n('t5-dia')/4,dVel=dArea>0?n('t5-cfm')*144/dArea:0;
+ document.getElementById('t5-big').innerHTML=fmt(dVel,0)+' <small>FPM air velocity</small>';
+ set('t5-s1',fmt(dArea,1)+' sq in ('+fmt(dArea/144,2)+' sq ft)');
+ set('t5-s2',dVel<=400?'Quiet - return-branch range':dVel<=600?'OK branch / return trunk':dVel<=700?'OK trunk, fast branch':dVel<=900?'OK trunk, fast branch':'Over 900 FPM trunk maximum');
+ var sre=Math.min(100,Math.max(0,n('t6-sre')))/100;
+ var heatOut=1.08*n('t6-cfm')*n('t6-dt'),rec=heatOut*sre;
+ var season=1.08*n('t6-cfm')*n('t6-avgdt')*sre*24*n('t6-days')/1000000;
+ document.getElementById('t6-big').innerHTML=fmt(rec,0)+' <small>BTU/h recovered on the design day</small>';
+ set('t6-s1',fmt(heatOut-rec,0)+' BTU/h');set('t6-s2',fmt(season,2)+' MMBTU');
+}
+document.querySelectorAll('input').forEach(function(el){el.addEventListener('input',calc);});
+calc();
+</script></body></html>
